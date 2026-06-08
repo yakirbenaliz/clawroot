@@ -1,0 +1,25 @@
+# Secrets — NEVER commit
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.ruff_cache/
+.pytest_cache/
+
+# Scanner working dirs
+.mps-clones/
+tmp/
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+.ruff_cache/
